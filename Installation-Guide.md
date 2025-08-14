@@ -1,4 +1,3 @@
-# Installation Guide
 
 This guide provides step-by-step instructions for installing and setting up Recaller in various environments, from local development to production deployment.
 
