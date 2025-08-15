@@ -121,5 +121,5 @@
 
 ---
 
-*Last updated: August 13, 2025*
+*Last updated: August 15, 2025*
 *Built with ❤️ for privacy and productivity.*
