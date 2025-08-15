@@ -35,17 +35,17 @@
 ## 🚀 Key Features
 
 ### Financial Management
-- **Transaction Tracking**: Credit/debit transactions with categorization
-- **Recurring Payments**: Automated EMIs, salary, and subscription management
-- **Budget Management**: Spending limits and alerts
-- **Multi-Currency Support**: International transaction handling
-- **Financial Analytics**: Insights and reporting
+- [ ] **Transaction Tracking**: Credit/debit transactions with categorization
+- [ ] **Recurring Payments**: Automated EMIs, salary, and subscription management
+- [ ] **Budget Management**: Spending limits and alerts
+- [ ] **Multi-Currency Support**: International transaction handling
+- [ ] **Financial Analytics**: Insights and reporting
 
 ### Personal Assistant
-- **Task Management**: To-dos, reminders, and recurring tasks
-- **Contact Management**: Personal and professional relationships
-- **Event Tracking**: Social activities and appointments
-- **Belongings Management**: Inventory and asset tracking
+- [x] **Task Management**: To-dos, reminders, and recurring tasks
+- [x] **Contact Management**: Personal and professional relationships
+- [ ] **Event Tracking**: Social activities and appointments
+- [ ] **Belongings Management**: Inventory and asset tracking
 
 ### Privacy & Security
 - **On-Device AI**: No data sent to third-party services
